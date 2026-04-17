@@ -1,0 +1,10 @@
+torch
+scanpy
+anndata
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+tqdm
+pyyaml
