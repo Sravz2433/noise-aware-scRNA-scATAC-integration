@@ -1,0 +1,38 @@
+dataset:
+  name: "10k_PBMC_Multiome"
+  species: "human"
+
+  filtered_matrix:
+    "data/raw/pbmc10k_filtered.h5"
+
+  raw_matrix:
+    "data/raw/pbmc10k_raw.h5"
+
+  barcode_metrics:
+    "data/raw/pbmc10k_barcode_metrics.csv"
+
+  atac_peaks:
+    "data/raw/pbmc10k_atac_peaks.bed"
+
+  atac_annotation:
+    "data/raw/pbmc10k_atac_peak_annotation.tsv"
+
+preprocessing:
+
+  rna:
+    n_top_genes: 2000
+    target_sum: 10000
+
+  atac:
+    min_cells: 10
+    n_lsi_components: 50
+
+split:
+  train: 0.70
+  validation: 0.15
+  test: 0.15
+
+training:
+  batch_size: 128
+
+random_seed: 42

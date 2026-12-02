@@ -1,0 +1,6 @@
+metric,biological,noise
+mean_abs_qc_correlation,0.14075985241238076,0.23863468681893465
+max_abs_qc_correlation,0.6458878743389306,0.7349807844337579
+noise_to_bio_qc_ratio,1.0,1.6953320334537745
+mean_5fold_qc_r2,0.2328515162070592,0.2807460188865662
+collapsed_dimensions,0.0,0.0
