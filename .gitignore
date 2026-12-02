@@ -39,3 +39,40 @@ src/models/encoders/__pycache__/atac_encoder.cpython-311.pyc
 src/models/attention/__pycache__/transformers.cpython-311.pyc
 src/models/encoders/__pycache__/shared_encoder.cpython-311.pyc
 src/models/attention/__pycache__/cross_attention.cpython-311.pyc
+old data/raw/rna/rna.py
+old data/raw/rna/matrix.mtx.gz
+old data/raw/rna/features.tsv.gz
+old data/raw/rna/barcodes.tsv.gz
+old data/raw/atac/GSM8187205_sample1_atac_fragments.tsv.gz.tbi
+old data/raw/atac/GSM8187205_sample1_atac_fragments.tsv.gz
+old data/raw/atac/GSM8187205_sample1_atac_cut_sites.bigwig
+old data/processed/rna_processed.h5ad
+old data/processed/atac_processed.h5ad
+old data/processed/atac_lsi.csv
+old data/AdBrainCortex/raw/rna/matrix.mtx.gz
+old data/AdBrainCortex/raw/rna/genes.tsv.gz
+old data/AdBrainCortex/raw/rna/features.tsv.gz
+old data/AdBrainCortex/raw/rna/barcodes.tsv.gz
+old data/AdBrainCortex/raw/atac/peaks.tsv.gz
+old data/AdBrainCortex/raw/atac/matrix.mtx.gz
+old data/AdBrainCortex/raw/atac/features.tsv.gz
+old data/AdBrainCortex/raw/atac/barcodes.tsv.gz
+old data/AdBrainCortex/processed/rna_processed.h5ad
+old data/AdBrainCortex/processed/atac_processed.h5ad
+checkpoints/best_model.pt
+checkpoints/last_model.pt
+data/processed/test/atac.h5ad
+data/processed/test/qc.pt
+data/processed/test/rna.h5ad
+data/processed/train/atac.h5ad
+data/processed/train/qc.pt
+data/processed/train/rna.h5ad
+data/processed/val/atac.h5ad
+data/processed/val/qc.pt
+data/processed/val/rna.h5ad
+data/raw/pbmc10k_atac_peak_annotation.tsv
+data/raw/pbmc10k_atac_peaks.bed
+data/raw/pbmc10k_barcode_metrics.csv
+data/raw/pbmc10k_filtered.h5
+data/raw/pbmc10k_raw.h5
+outputs/reconstruction/test_reconstructions.npz
